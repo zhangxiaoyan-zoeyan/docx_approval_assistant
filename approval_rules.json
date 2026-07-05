@@ -1,0 +1,12 @@
+{
+  "RequiredTexts": [
+    "两化公司"
+  ],
+  "ForbiddenTexts": [
+    "示例禁用词",
+    "错误公司名"
+  ],
+  "MinTextLength": 10,
+  "CheckHeadersFooters": true,
+  "CheckComments": true
+}

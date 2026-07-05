@@ -1,0 +1,37 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Codex/local agent workspace metadata
+.agents/
+
+# User documents and Word temporary files
+*.doc
+*.docx
+~$*.docx
+
+# Generated approval reports
+docx_approval_report_*.txt
+reports/
+output/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
